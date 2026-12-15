@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>马西猫网站_马西猫品种介绍_马西猫精品猫舍</title>
+<meta name="description" content="马西猫网站是专注马西猫科普与精品繁育的品牌站，介绍马西猫性格、毛色、饲养要点、健康档案与购买流程，提供透明可追溯的马西猫服务。">
+<meta name="keywords" content="马西猫,马西猫网站,马西猫品种,马西猫猫舍,马西猫领养">
+<meta name="author" content="马西猫网站">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.maxicat.example/">
+<meta property="og:title" content="马西猫网站_马西猫品种介绍_马西猫精品猫舍">
+<meta property="og:description" content="马西猫网站：马西猫品种科普、性格解析、精品猫舍与健康档案公开展示。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#2f5d63;
+  --brand-dark:#1e4046;
+  --brand-light:#8fb6b5;
+  --accent:#c9734a;
+  --accent-soft:#f0d9c8;
+  --bg:#f6f8f7;
+  --surface:#ffffff;
+  --ink:#1b2a2c;
+  --ink-2:#46595b;
+  --line:#dbe4e3;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(24,52,56,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.2px;}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem);}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(92%,var(--max));margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-dark);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.5px;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  flex:0 0 auto;
+}
+.nav-toggle{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand);color:#fff;border:none;padding:.55rem .9rem;
+  border-radius:10px;font-size:.92rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-dark);}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand-dark);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(143,182,181,.55),transparent 70%),
+    radial-gradient(700px 380px at 0% 110%,rgba(201,115,74,.22),transparent 70%),
+    var(--surface);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr 1fr;gap:2.4rem;align-items:center;
+  padding:clamp(2rem,5vw,4rem) 0;
+}
+.hero-copy .eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#8b4a29;font-size:.82rem;font-weight:700;
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero-copy p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-2);}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.3rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,93,99,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{background:var(--surface);color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand-light);transform:translateY(-2px);}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand-dark);}
+.hero-stats div span{font-size:.85rem;color:var(--ink-2);}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head .kicker{
+  color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:2px;
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-2);}
+.bg-alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(24,52,56,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-light);}
+.card h3{color:var(--brand-dark);}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0;}
+.card .tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand-dark);
+  background:#e8f0ef;border-radius:999px;padding:.18rem .65rem;margin-bottom:.7rem;
+}
+.card-media{border-radius:12px;overflow:hidden;margin-bottom:1rem;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.05);}
+
+/* feature list */
+.feature-list{list-style:none;padding:0;margin:0;display:grid;gap:.85rem;}
+.feature-list li{
+  display:flex;gap:.7rem;align-items:flex-start;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;font-size:.95rem;
+}
+.feature-list li i{
+  flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:#e8f0ef;
+  color:var(--brand-dark);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:.85rem;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);
+  background:var(--surface);border-radius:12px;padding:.35rem .6rem;margin-left:auto;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;font-size:.92rem;padding:.4rem .3rem;width:14rem;
+  color:var(--ink);
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:8px;padding:.45rem .8rem;
+  font-size:.86rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.no-result{display:none;color:var(--ink-2);font-size:.95rem;padding:1rem 0;}
+
+/* article / news */
+.news-item{
+  display:grid;grid-template-columns:190px 1fr;gap:1.2rem;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;align-items:center;transition:box-shadow .22s,transform .22s;
+}
+.news-item:hover{box-shadow:var(--shadow);transform:translateX(4px);}
+.news-item img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.news-item h3{margin:.15rem 0 .35rem;font-size:1.06rem;}
+.news-item p{font-size:.92rem;color:var(--ink-2);margin-bottom:.4rem;}
+.meta{font-size:.82rem;color:#6b8083;display:flex;gap:.9rem;flex-wrap:wrap;}
+.news-stack{display:grid;gap:1rem;}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--surface);}
+.faq-item + .faq-item{border-top:1px solid var(--line);}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+  transition:background .2s;
+}
+.faq-q:hover{background:#eef4f3;}
+.faq-q .sign{flex:0 0 auto;font-size:1.2rem;color:var(--accent);transition:transform .25s;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.15rem;color:var(--ink-2);font-size:.95rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* reviews / reactions */
+.stat-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:.9rem;}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  background:var(--surface);color:var(--ink-2);border-radius:999px;
+  padding:.42rem .9rem;font-size:.86rem;cursor:pointer;font-family:inherit;
+  transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.mini-btn.liked{background:#fdece4;border-color:var(--accent);color:#a2542c;font-weight:700;}
+.mini-btn.saved{background:#e8f0ef;border-color:var(--brand);color:var(--brand-dark);font-weight:700;}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.split figure img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.check-list li{display:flex;gap:.6rem;font-size:.95rem;color:var(--ink-2);}
+.check-list li::before{content:"✓";color:var(--brand);font-weight:800;}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:0 14px 40px rgba(30,64,70,.28);
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#dcebea;max-width:640px;margin:0 auto 1.4rem;}
+.cta-band .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.22);}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);}
+.cta-band .btn-primary:hover{background:var(--accent-soft);}
+
+/* footer */
+.site-footer{background:#16333a;color:#c5d6d6;padding:3rem 0 1.5rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:#c5d6d6;font-size:.92rem;}
+.site-footer a:hover{color:#fff;}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#9eb7b7;
+}
+
+/* toast + modal + to top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:120;
+  box-shadow:0 10px 26px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,32,36,.55);display:none;
+  place-items:center;padding:1rem;z-index:130;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:var(--surface);border-radius:18px;padding:1.6rem;max-width:520px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand-dark);}
+.modal .close{
+  float:right;border:none;background:#eef4f3;color:var(--ink-2);width:32px;height:32px;
+  border-radius:50%;cursor:pointer;font-size:1rem;
+}
+.modal .close:hover{background:var(--accent-soft);}
+.form-row{display:grid;gap:.55rem;margin-top:.9rem;}
+.form-row label{font-size:.88rem;font-weight:700;color:var(--ink-2);}
+.form-row input,.form-row select,.form-row textarea{
+  border:1px solid var(--line);border-radius:10px;padding:.6rem .7rem;font-size:.94rem;
+  font-family:inherit;color:var(--ink);background:#fbfdfd;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;}
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:110;
+  box-shadow:0 8px 20px rgba(47,93,99,.35);
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .split{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .main-nav{
+    display:none;width:100%;border-top:1px solid var(--line);padding-top:.6rem;margin-top:.2rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .header-bar{flex-wrap:wrap;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;}
+  .news-item img{aspect-ratio:16/9;}
+  .search-box{width:100%;margin-left:0;}
+  .search-box input{width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1rem;}
+}
+@media (min-width:769px){
+  .nav-toggle{display:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="马西猫网站 首页">
+      <span class="logo-mark" aria-hidden="true">马</span>
+      <span>马西猫网站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">品种概览</a></li>
+        <li><a href="#traits">性格与毛色</a></li>
+        <li><a href="#care">饲养要点</a></li>
+        <li><a href="#cattery">健康猫舍</a></li>
+        <li><a href="#news">马西猫资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">马西猫网站 · 品种科普与健康档案</span>
+        <h1 id="heroTitle">马西猫网站：把一只马西猫的性格、血统与日常讲清楚</h1>
+        <p class="lead">马西猫网站是一个围绕马西猫建立的内容与服务平台。我们不做夸张的承诺，只把马西猫的品种来源、体态特征、毛色变化、社交习性、饮食结构、健康管理以及接猫流程逐条写明白，帮助你在做决定前拥有足够的信息。</p>
+        <p class="lead">从挑选马西猫幼猫到回家后的第一个月适应期，从换粮节奏到定期体检项目，这里整合了繁殖者、营养师与行为观察者的长期经验，并公开每一只马西猫的健康档案与父母信息。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cattery">查看健康猫舍</a>
+          <a class="btn btn-ghost" href="#care">了解饲养要点</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 年</strong><span>马西猫繁育与护理记录</span></div>
+          <div><strong>860+</strong><span>已公开健康档案</span></div>
+          <div><strong>96%</strong><span>回访满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=1200&q=80" alt="一只毛色柔软、眼神专注的马西猫趴在窗边软垫上">
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">品种概览</span>
+        <h2 id="introTitle">马西猫是什么猫：一个以陪伴为核心的中大型短毛猫</h2>
+        <p>马西猫的体型介于中型与大型之间，骨架结实、被毛短而密，触感像细腻的丝绒。它的头型圆润、颊部饱满，耳位略低而圆，眼睛大而有神，常见琥珀、金绿与浅铜色。整体气质沉稳，不喧闹，却对人保持稳定的关注。马西猫网站整理的品种资料显示，它并非极端造型的猫，而是强调骨量、健康与被毛厚度的平衡。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">品种来源</span>
+          <h3>稳定血系的长期选育</h3>
+          <p>马西猫的培育方向一直围绕“结实、温顺、易相处”展开。经过多代筛选，成年个体体态匀称，四肢有力，行走时的步幅放松而稳。繁育者更关注遗传健康与性格稳定，而不是刻意追求夸张的脸型或过长的被毛。</p>
+        </article>
+        <article class="card">
+          <span class="tag">体态特征</span>
+          <h3>骨架、被毛与表情的统一</h3>
+          <p>马西猫被毛短密且略带弹性，颈部与胸前的毛量稍厚，尾部毛茸却不过长。体重方面，成年公猫约 5.5 至 8 公斤，母猫略轻。脸颊饱满但不过度下垂，鼻梁宽度适中，整体表情温和。</p>
+        </article>
+        <article class="card">
+          <span class="tag">适配场景</span>
+          <h3>适合有规律生活的家庭</h3>
+          <p>马西猫对家庭节奏的适应力较强，能接受早晚固定的互动时间。它在独处时较少出现破坏性行为，但仍需要每天有陪伴、攀爬与抓挠。家中若有儿童或老年成员，稳定的情绪特征让它更容易融入。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAITS + FILTER -->
+  <section class="bg-alt" id="traits" aria-labelledby="traitsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">性格与毛色</span>
+        <h2 id="traitsTitle">按毛色与性格偏好筛选你关注的马西猫类型</h2>
+        <p>马西猫的毛色组合丰富，不同毛色在视觉上差异明显，但性格仍以个体为主。下面的筛选器可帮助你快速查看常见毛色与典型性格描述，输入关键词也能实时过滤结果。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="毛色筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="cool">冷色系</button>
+        <button class="chip" data-filter="warm">暖色系</button>
+        <button class="chip" data-filter="tabby">虎斑与双色</button>
+        <div class="search-box">
+          <label for="traitSearch" class="skip">搜索马西猫特征</label>
+          <input id="traitSearch" type="search" placeholder="输入毛色或性格关键词…">
+          <button type="button" id="traitSearchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="traitGrid">
+        <article class="card" data-cat="cool" data-keywords="银灰 银渐层 安静 温柔 独处">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?auto=format&fit=crop&w=800&q=80" alt="银灰色短毛马西猫安静趴在浅色地毯上的正面特写"></div>
+          <span class="tag">银灰渐层</span>
+          <h3>银灰渐层：安静内敛的观察者</h3>
+          <p>毛尖带银，底绒浅，整体清冷通透。这类马西猫通常好奇心强但动作克制，喜欢在高处观察。适合安静的家庭环境，需要主人主动发起互动。</p>
+        </article>
+        <article class="card" data-cat="cool" data-keywords="蓝灰 蓝猫 憨厚 稳 亲和">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=800&q=80" alt="蓝灰色被毛的马西猫蹲坐在木质窗台边"></div>
+          <span class="tag">蓝灰</span>
+          <h3>蓝灰：憨厚沉稳的陪伴型</h3>
+          <p>蓝灰色被毛密度高，触感厚实。这类马西猫性格相对憨厚，对陌生人的接受度较高，常主动靠近人蹭腿，适合初次养猫的家庭。</p>
+        </article>
+        <article class="card" data-cat="warm" data-keywords="奶油 橘金 暖 活泼 粘人">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=800&q=80" alt="奶油橘金色马西猫在阳光下眯眼休息的近景"></div>
+          <span class="tag">奶油橘金</span>
+          <h3>奶油橘金：热情外向的互动派</h3>
+          <p>暖调毛色在自然光下层次丰富。这类马西猫精力较足，喜欢跟着人走动，对玩具和追逐游戏响应迅速，适合有较多互动时间的家庭。</p>
+        </article>
+        <article class="card" data-cat="warm" data-keywords="巧克力 深棕 浓 温顺 稳定">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1519052537078-e6302a4968d4?auto=format&fit=crop&w=800&q=80" alt="巧克力色马西猫侧身站立，被毛浓密有光泽"></div>
+          <span class="tag">巧克力</span>
+          <h3>巧克力：温和稳定的慢节奏</h3>
+          <p>深棕毛色对比柔和，眼瞳多为琥珀色。这类马西猫节奏偏慢，进食与睡眠规律，情绪起伏小，适合老人家庭或需要安静陪伴的场景。</p>
+        </article>
+        <article class="card" data-cat="tabby" data-keywords="虎斑 条纹 敏捷 好奇 探索">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1541140532154-b024d705b90a?auto=format&fit=crop&w=800&q=80" alt="带清晰虎斑条纹的马西猫抬头望向镜头"></div>
+          <span class="tag">虎斑</span>
+          <h3>虎斑：敏捷好奇的探索者</h3>
+          <p>条纹清晰、对比强烈。这类马西猫对环境的探索欲更强，擅长攀爬与跳跃，需要配置足够高度的抓柱与置物架满足其活动需求。</p>
+        </article>
+        <article class="card" data-cat="tabby" data-keywords="双色 白 手套 亲和 讨喜">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=800&q=80" alt="面部与脚掌带白色斑块的马西猫双色个体"></div>
+          <span class="tag">双色</span>
+          <h3>双色：亲和人气的面孔</h3>
+          <p>面部与四肢呈对称或不规则白斑，辨识度高。这类马西猫普遍亲和、爱叫，对人有较强的回应意愿，适合喜欢热络氛围的家庭。</p>
+        </article>
+      </div>
+      <p class="no-result" id="traitNoResult">没有找到匹配的马西猫类型，试试“银灰”“虎斑”或“温和”等关键词。</p>
+
+      <div class="stat-row">
+        <button class="mini-btn" id="likeBtn" type="button">👍 喜欢这篇文章 <span id="likeCount">128</span></button>
+        <button class="mini-btn" id="saveBtn" type="button">🔖 收藏本页</button>
+        <button class="mini-btn" id="copyBtn" type="button">🔗 复制链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARE -->
+  <section id="care" aria-labelledby="careTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">饲养要点</span>
+        <h2 id="careTitle">马西猫日常照护：从饮食结构到行为陪伴</h2>
+        <p>马西猫体格结实，但并不代表可以随意喂食。合理的蛋白质比例、固定的进食节奏与足够的饮水量，是维持其被毛质感与体重稳定的基础。以下要点由马西猫网站的护理团队长期随访整理。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <ul class="feature-list">
+            <li><i>1</i><div><strong>蛋白质优先的饮食结构。</strong>成年马西猫每日蛋白质供给建议以动物性蛋白为主，湿粮比例可逐步提升至三成以上，帮助维持肌肉量与被毛光泽。</div></li>
+            <li><i>2</i><div><strong>定时定量，避免自由采食。</strong>相比长期敞开供食，分餐制更利于控制体重。幼猫阶段可少量多餐，成年后固定两至三餐为宜。</div></li>
+            <li><i>3</i><div><strong>饮水与泌尿健康。</strong>马西猫对饮水位置敏感，建议多点摆放水碗并每日更换，配合流动饮水设备，减少泌尿系统风险。</div></li>
+            <li><i>4</i><div><strong>每周梳毛与耳眼清洁。</strong>短密被毛换季时掉毛集中，每周梳毛两到三次即可；耳道与眼角按需清洁，避免过度处理。</div></li>
+            <li><i>5</i><div><strong>每天不少于十五分钟的专注互动。</strong>逗猫棒、嗅闻游戏与藏食玩具交替使用，比单纯的抚摸更能满足马西猫的探索需求。</div></li>
+          </ul>
+        </div>
+        <figure class="split" style="grid-template-columns:1fr;">
+          <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?auto=format&fit=crop&w=1000&q=80" alt="马西猫在食盆旁安静进食，背景整洁明亮">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATTERY -->
+  <section class="bg-alt" id="cattery" aria-labelledby="catteryTitle">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1606214174585-fe31582dc6ee?auto=format&fit=crop&w=1000&q=80" alt="明亮整洁的马西猫舍内景，猫爬架与休息区排列有序">
+        </figure>
+        <div>
+          <span class="kicker">健康猫舍</span>
+          <h2 id="catteryTitle">马西猫网站的健康标准：可追溯、可查验、可回访</h2>
+          <p>我们相信信任来自透明。每一只在马西猫网站登记的马西猫，都拥有独立的健康档案，记录疫苗、驱虫、体检与父母信息。接猫前你可以查看全部记录，接猫后仍可通过回访通道继续获得护理建议。</p>
+          <ul class="check-list">
+            <li>父母信息与遗传筛查结果可公开查验</li>
+            <li>两月龄后完成基础疫苗与体内外驱虫</li>
+            <li>离舍前完成一次全面体检并出具报告</li>
+            <li>提供三十天适应期内的护理指导与回访</li>
+            <li>猫舍环境每日清洁，分区饲养减少应激</li>
+          </ul>
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" data-modal-open="applyModal">申请查看健康档案</button>
+            <button class="btn btn-ghost" type="button" data-modal-open="authorModal">了解监护团队</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">马西猫资讯</span>
+        <h2 id="newsTitle">近期动态与观察记录</h2>
+        <p>马西猫网站持续发布品种观察、护理实验与家庭回访记录，内容以实用为准，不做夸张描述。</p>
+      </div>
+      <div class="news-stack">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=600&q=80" alt="换成低敏配方后毛色更亮的马西猫侧脸">
+          <div>
+            <h3>换粮节奏观察：马西猫的七天过渡更稳妥</h3>
+            <p>本期随访记录了十二只马西猫在七天换粮过程中的进食量与排便情况。采用按比例替换的方式，其适应速度明显优于三天快速切换，建议肠胃敏感的个体延长到十天。</p>
+            <div class="meta"><span>2026-11-18</span><span>饮食护理</span><span>回访样本 12 例</span></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1596854407944-bf87f6fdd49e?auto=format&fit=crop&w=600&q=80" alt="马西猫在多层猫爬架上向下张望">
+          <div>
+            <h3>垂直空间改造：让马西猫的活动更充分</h3>
+            <p>马西猫对高处有天然偏好。我们对比了三种层高配置，发现将主抓柱提升至一米八并增加踏台后，单日跳跃次数提升约四成，家具抓挠行为出现下降。</p>
+            <div class="meta"><span>2026-11-05</span><span>行为观察</span><span>周期 6 周</span></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1561948955-570b270e7c36?auto=format&fit=crop&w=600&q=80" alt="马西猫幼猫安静躺在主人膝上，眼神放松">
+          <div>
+            <h3>新家适应期：马西猫的一周行为线索</h3>
+            <p>初到新家的马西猫通常会经历谨慎、试探与放松三个节点。家长若能在前三天保持低刺激环境，并提供固定气味的安全窝，适应期平均可缩短一至两天。</p>
+            <div class="meta"><span>2026-10-22</span><span>家庭回访</span><span>样本 9 户</span></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1529778873920-4da4926a72c2?auto=format&fit=crop&w=600&q=80" alt="兽医为马西猫进行口腔与耳道检查">
+          <div>
+            <h3>年度体检清单：马西猫需要关注的项目</h3>
+            <p>除常规体重与体温检测外，建议每年补充口腔检查、尿检与心部听诊。马西猫体型偏结实，体重增长容易掩盖运动量不足的问题，体况评分应作为必查项。</p>
+            <div class="meta"><span>2026-10-09</span><span>健康管理</span><span>年度建议</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="bg-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faqTitle">关于马西猫的常见疑问</h2>
+        <p>以下问题来自马西猫网站的真实咨询整理，点击标题即可展开查看答案。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">马西猫适合第一次养猫的人吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">整体来看比较适合。马西猫情绪稳定、适应力较好，对家庭节奏的宽容度高。但仍需每天安排固定的互动时间，并提前准备好抓柱、猫砂盆与安静的休息区，避免因为准备不足造成初期应激。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">马西猫的掉毛量在什么水平？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">属于中等偏少。日常掉毛并不夸张，换季时会集中在两周左右出现。每周梳毛两到三次，并在换毛期适当增加梳理频率，基本可以将掉毛控制在容易清理的范围。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">马西猫可以和小孩一起生活吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以，但需要建立互动规则。马西猫性情温和，对孩子的耐心较足，不过孩子应学会不追逐、不强行抱猫，并避免在猫进食与睡眠时打扰。早期做好环境共处引导会明显降低摩擦。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在马西猫网站查看健康档案需要什么条件？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">你可以通过页面的申请入口提交基本信息，我们会根据你关注的月龄与毛色，提供对应个体的疫苗、驱虫与体检记录。所有档案都支持逐项核对，不接受模糊或口头说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">马西猫需要特别的美容护理吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">不需要频繁洗澡。短密被毛本身清洁力较好，过度洗浴反而会破坏皮肤屏障。日常以梳毛、耳眼清洁与定期剪指甲为主，通常三到六个月根据实际情况洗护一次即可。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="ctaTitle">想更了解一只具体的马西猫？</h2>
+        <p>提交你关注的月龄、毛色与家庭环境，马西猫网站会为你整理匹配的健康档案与护理建议，并在回访期持续跟进。</p>
+        <div class="hero-actions" style="justify-content:center;">
+          <button class="btn btn-primary" type="button" data-modal-open="applyModal">提交信息申请</button>
+          <a class="btn btn-ghost" href="#top">返回页面顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-label="页脚">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>马西猫网站</h3>
+        <p style="font-size:.92rem;color:#b6cbcb;">一个围绕马西猫的品种科普与健康服务平台，持续记录性格、毛色、护理与回访数据，让每一次了解都有据可查。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-links">
+          <li><a href="#intro">品种概览</a></li>
+          <li><a href="#traits">性格与毛色</a></li>
+          <li><a href="#care">饲养要点</a></li>
+          <li><a href="#cattery">健康猫舍</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul class="footer-links">
+          <li><a href="#news">马西猫资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#intro">体态特征</a></li>
+          <li><a href="#care">饮食结构</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务与回访</h3>
+        <ul class="footer-links">
+          <li><a href="#cattery">健康档案查验</a></li>
+          <li><a href="#faq">接猫前咨询</a></li>
+          <li><a href="#news">家庭回访记录</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 马西猫网站 · 专注马西猫品种科普与健康服务</span>
+      <span>内容更新时间：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="applyModal" role="dialog" aria-modal="true" aria-labelledby="applyTitle">
+  <div class="modal">
+    <button class="close" type="button" data-modal-close aria-label="关闭弹窗">✕</button>
+    <h3 id="applyTitle">申请查看马西猫健康档案</h3>
+    <p style="font-size:.92rem;color:var(--ink-2);">填写关注信息后，我们会整理对应个体的疫苗、驱虫与体检记录，并通过你留下的联系方式反馈。</p>
+    <form id="applyForm">
+      <div class="form-row">
+        <label for="applyName">称呼</label>
+        <input id="applyName" name="name" type="text" placeholder="例如：陈女士" required>
+      </div>
+      <div class="form-row">
+        <label for="applyColor">关注的毛色</label>
+        <select id="applyColor" name="color">
+          <option>银灰渐层</option>
+          <option>蓝灰</option>
+          <option>奶油橘金</option>
+          <option>巧克力</option>
+          <option>虎斑</option>
+          <option>双色</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="applyNote">补充说明</label>
+        <textarea id="applyNote" name="note" rows="3" placeholder="家庭环境、养猫经验或关注点"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-modal-close>取消</button>
+        <button class="btn btn-primary" type="submit">提交申请</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="close" type="button" data-modal-close aria-label="关闭弹窗">✕</button>
+    <h3 id="authorTitle">马西猫监护团队</h3>
+    <p style="font-size:.94rem;color:var(--ink-2);">团队由繁育观察员、宠物营养顾问与行为记录员组成，长期负责马西猫幼猫成长记录、接猫前评估与接猫后的回访跟进。</p>
+    <p style="font-size:.94rem;color:var(--ink-2);">观察员负责记录幼猫的进食、活动与社交反应；营养顾问依据体况调整喂食方案；行为记录员则在家庭回访中收集适应期数据，用于优化后续护理建议。</p>
+    <p style="font-size:.94rem;color:var(--ink-2);">所有记录均按个体归档，家长可在申请后查看与其关注个体相关的阶段性报告。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" data-modal-close>我知道了</button>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"马西猫网站",
+  "url":"https://www.maxicat.example/",
+  "inLanguage":"zh-CN",
+  "description":"马西猫网站是专注马西猫科普与精品繁育的品牌站，介绍马西猫性格、毛色、饲养要点、健康档案与接猫流程。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"马西猫网站",
+    "description":"围绕马西猫提供品种科普、健康档案与家庭回访服务。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140;
+    var current=0;
+    sections.forEach(function(s,i){
+      if(s && s.offsetTop<=pos) current=i;
+    });
+    navLinks.forEach(function(a,i){a.classList.toggle('active',i===current);});
+    toTopBtn.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+
+  /* 毛色筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#traitGrid .card'));
+  var searchInput=document.getElementById('traitSearch');
+  var searchBtn=document.getElementById('traitSearchBtn');
+  var noResult=document.getElementById('traitNoResult');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=activeFilter==='all'||card.dataset.cat===activeFilter;
+      var text=(card.dataset.keywords+' '+card.textContent).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    noResult.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',function(){applyFilter();toast('已按关键词筛选马西猫类型');});
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?n+1:n-1;
+    likeBtn.classList.toggle('liked',liked);
+    toast(liked?'感谢你的喜欢，已记录':'' );
+    if(!liked) toast('已取消喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.textContent=saved?'★ 已收藏':'🔖 收藏本页';
+    toast(saved?'已收藏本页，便于稍后查看':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制到剪贴板');
+      }).catch(function(){fallbackCopy(url);});
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');toast('链接已复制到剪贴板');}
+    catch(e){toast('复制失败，请手动复制地址');}
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 折叠 */
+  var faqItems=Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    btn.addEventListener('click',function(){
+      var open=item.classList.contains('open');
+      faqItems.forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 弹窗 */
+  var modals=Array.prototype.slice.call(document.querySelectorAll('.modal-mask'));
+  document.querySelectorAll('[data-modal-open]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var m=document.getElementById(btn.dataset.modalOpen);
+      if(m){m.classList.add('show');}
+    });
+  });
+  document.querySelectorAll('[data-modal-close]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      btn.closest('.modal-mask').classList.remove('show');
+    });
+  });
+  modals.forEach(function(m){
+    m.addEventListener('click',function(e){
+      if(e.target===m){m.classList.remove('show');}
+    });
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){
+      modals.forEach(function(m){m.classList.remove('show');});
+    }
+  });
+
+  /* 申请表单 */
+  var applyForm=document.getElementById('applyForm');
+  applyForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('applyName').value.trim();
+    document.getElementById('applyModal').classList.remove('show');
+    applyForm.reset();
+    toast('申请已提交，' + (name?name+'，':'') + '我们会尽快反馈健康档案');
+  });
+
+  /* 回到顶部 */
+  var toTopBtn=document.getElementById('toTop');
+  toTopBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 卡片悬停动效已由 CSS 处理 */
+})();
+</script>
+</body>
+  </html>
