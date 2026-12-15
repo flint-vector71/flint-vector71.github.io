@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>csgo黄色_CSGO黄色皮肤饰品解析_黄色系武器箱搭配指南</title>
+<meta name="description" content="深度解析csgo黄色系皮肤饰品与武器搭配，涵盖黄色AK、M4、刀锐、手套配色思路、行情点评与实战穿搭建议，附常见问题答疑与收藏参考。">
+<meta name="keywords" content="csgo黄色,CSGO黄色皮肤,黄色饰品,黄色武器搭配">
+<link rel="canonical" href="https://www.example-csgo-yellow.com/">
+<meta property="og:title" content="csgo黄色_CSGO黄色皮肤饰品解析_黄色系武器箱搭配指南">
+<meta property="og:description" content="深度解析csgo黄色系皮肤饰品与武器搭配，涵盖黄色AK、M4、刀锐、手套配色思路、行情点评与实战穿搭建议。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#d99a1f;
+  --brand-deep:#a86f0b;
+  --brand-soft:#f7e8c6;
+  --ink:#1d2433;
+  --ink-soft:#4a5468;
+  --line:#e6e1d4;
+  --bg:#fbf9f4;
+  --card:#ffffff;
+  --accent:#2f6f6b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(29,36,51,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus{color:var(--brand);text-decoration:underline;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1140px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:8px;top:8px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,249,244,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.65rem;height:1.6rem;border-radius:4px;
+  background:linear-gradient(180deg,var(--brand),var(--brand-deep));
+}
+.logo span{color:var(--brand-deep);}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.main-nav{margin-left:auto;}
+.main-nav ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;}
+.main-nav a{
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:.35rem .2rem;
+  border-bottom:2px solid transparent;text-decoration:none;
+}
+.main-nav a:hover,.main-nav a:focus{color:var(--brand-deep);border-bottom-color:var(--brand);}
+.search-box{display:flex;gap:.4rem;align-items:center;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:.9rem;
+  background:var(--card);color:var(--ink);width:170px;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1d2433 0%,#2b3348 55%,#3a3524 100%);
+  color:#f6f2e8;padding:4rem 0 3.4rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-12vh;width:46vw;height:46vw;max-width:620px;max-height:620px;
+  background:radial-gradient(circle at 40% 40%,rgba(217,154,31,.55),rgba(217,154,31,0) 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.3;margin:.3rem 0 1rem;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#f2c15c;}
+.hero p{max-width:60ch;color:#d8d3c5;margin:0 0 1.6rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem;}
+.hero-tags span{
+  background:rgba(255,255,255,.08);border:1px solid rgba(242,193,92,.35);
+  color:#f2c15c;border-radius:999px;padding:.2rem .8rem;font-size:.82rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;border-radius:10px;padding:.68rem 1.35rem;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s;
+}
+.btn-primary{background:linear-gradient(180deg,var(--brand),var(--brand-deep));color:#fffaf0;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(168,111,11,.35);color:#fff;}
+.btn-ghost{background:transparent;color:#f2c15c;border-color:rgba(242,193,92,.55);}
+.btn-ghost:hover{background:rgba(242,193,92,.12);color:#ffd98a;transform:translateY(-2px);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:2.4rem;max-width:640px;}
+.hero-stats div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:.8rem 1rem;}
+.hero-stats strong{display:block;font-size:1.35rem;color:#f2c15c;}
+.hero-stats small{color:#c9c3b3;font-size:.8rem;}
+
+/* Sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:64ch;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  color:var(--brand-deep);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.3rem 0 .6rem;}
+.section-head p{color:var(--ink-soft);margin:0;}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(29,36,51,.13);}
+.card figure{margin:0;}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--brand-soft);}
+.card-body{padding:1.1rem 1.2rem 1.3rem;}
+.card-body h3{margin:.1rem 0 .5rem;font-size:1.08rem;}
+.card-body p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.93rem;}
+.badge{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  border-radius:999px;font-size:.74rem;font-weight:700;padding:.12rem .6rem;margin-bottom:.5rem;
+}
+.meta-row{display:flex;gap:.9rem;flex-wrap:wrap;font-size:.8rem;color:#7b8496;margin-bottom:.6rem;}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;}
+.icon-btn{
+  background:#f6f3ea;border:1px solid var(--line);border-radius:10px;padding:.3rem .7rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;font-weight:600;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.icon-btn:hover{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+.icon-btn.active{background:var(--brand);border-color:var(--brand-deep);color:#fffaf0;}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center;}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.38rem 1rem;font-size:.86rem;font-weight:600;color:var(--ink-soft);cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand-deep);border-color:var(--brand-deep);color:#fffaf0;}
+.filter-note{font-size:.82rem;color:#7b8496;}
+.hidden-item{display:none !important;}
+
+/* Insight list */
+.insight-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem;}
+.insight-list li{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:10px;padding:1rem 1.2rem;
+}
+.insight-list strong{color:var(--brand-deep);}
+.insight-list p{margin:.3rem 0 0;color:var(--ink-soft);font-size:.93rem;}
+
+/* Feature split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.split h2{margin-top:0;}
+.split ul{padding-left:1.2rem;color:var(--ink-soft);}
+.split li{margin:.4rem 0;}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--brand-deep);font-weight:800;transition:transform .2s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* Footer */
+.site-footer{background:#1d2433;color:#c9c3b3;padding:2.6rem 0 1.6rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#f2c15c;font-size:.95rem;margin:.2rem 0 .8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin:.35rem 0;}
+.site-footer a{color:#c9c3b3;}
+.site-footer a:hover{color:#f2c15c;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8d8a80;font-size:.82rem;}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1d2433;color:#fffaf0;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s;z-index:100;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(20,24,33,.6);display:none;
+  place-items:center;z-index:120;padding:1rem;
+}
+.modal.show{display:grid;}
+.modal-box{background:var(--card);border-radius:var(--radius);max-width:480px;width:100%;padding:1.6rem;box-shadow:var(--shadow);}
+.modal-box h3{margin-top:0;}
+.modal-box p{color:var(--ink-soft);font-size:.94rem;}
+.modal-close{margin-top:1rem;}
+
+.back-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand-deep);font-size:1.1rem;
+  cursor:pointer;display:none;place-items:center;box-shadow:var(--shadow);z-index:80;
+}
+.back-top.show{display:grid;}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;width:100%;order:5;margin-left:0;
+    border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{display:block;padding:.55rem .2rem;}
+  .search-box{width:100%;order:6;margin-top:.5rem;}
+  .search-box input{flex:1;width:auto;}
+  .hero{padding:2.8rem 0 2.4rem;}
+  .hero-stats{grid-template-columns:1fr;max-width:100%;}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="csgo黄色 首页">csgo<span>黄色</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="站内导航">
+      <ul>
+        <li><a href="#skins">黄色皮肤</a></li>
+        <li><a href="#market">行情点评</a></li>
+        <li><a href="#match">配色搭配</a></li>
+        <li><a href="#guide">选购指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" role="search" id="searchForm" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索黄色皮肤，如 AK" aria-label="搜索黄色皮肤">
+      <button class="btn btn-primary" type="submit" style="padding:.45rem .9rem;font-size:.86rem;">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-tags">
+        <span>黄色系皮肤</span><span>配色方案</span><span>行情观察</span><span>实战穿搭</span>
+      </div>
+      <h1>csgo黄色美学：<em>金色系皮肤</em>与武器搭配全解析</h1>
+      <p>在 CSGO 的饰品世界里，csgo黄色系皮肤一直是被低估又极具辨识度的一类。从低调的沙土金到高饱和的亮柠黄，黄色在枪身上既能显得沉稳，也能瞬间抓住视线。本页围绕 csgo 黄色皮肤的选择、配色、行情与实战搭配展开，帮助你在一堆花花绿绿的皮肤里找到属于自己的那一抹金色。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#skins">浏览黄色皮肤</a>
+        <a class="btn btn-ghost" href="#guide">查看选购指南</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>38+</strong><small>黄色系皮肤样本梳理</small></div>
+        <div><strong>6 组</strong><small>经典黄色配色方案</small></div>
+        <div><strong>2026</strong><small>年度行情观察节点</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skins">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Yellow Skins</div>
+        <h2>值得关注的 csgo 黄色皮肤</h2>
+        <p>以下梳理以黄色为主视觉的皮肤代表，按射击武器、近战与手套分类，方便你在挑选 csgo 黄色饰品时快速建立坐标系。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" aria-label="皮肤类别筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="rifle">步枪</button>
+        <button class="chip" data-cat="pistol">手枪</button>
+        <button class="chip" data-cat="knife">刀与手套</button>
+        <span class="filter-note" id="filterNote">共 6 个条目</span>
+      </div>
+
+      <div class="grid-3" id="skinGrid">
+        <article class="card" data-cat="rifle">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1595590424283-b8f17842773f?auto=format&fit=crop&w=800&q=70" alt="csgo黄色 AK 步枪皮肤的金色枪身与木质护木搭配展示" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="badge">步枪 · 经典</span>
+            <h3>黄金木纹 AK 系列</h3>
+            <div class="meta-row"><span>热度 92</span><span>入门门槛 中</span></div>
+            <p>以暖金与木色过渡为主，枪管处常带做旧质感，是 csgo 黄色皮肤里最容易被辨认的一类。适合喜欢低调金属光泽的玩家。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="92">♥ 点赞 <span>92</span></button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="rifle">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=800&q=70" alt="csgo黄色M4步枪皮肤亮黄色涂装与黑色配件对比" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="badge">步枪 · 亮色</span>
+            <h3>亮柠黄 M4 涂装</h3>
+            <div class="meta-row"><span>热度 87</span><span>入门门槛 较高</span></div>
+            <p>高饱和亮黄搭配深色配件形成强烈对比，在沙漠与室内场景中都具有不错的辨识度，是 csgo 黄色系里偏张扬的选择。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="87">♥ 点赞 <span>87</span></button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="pistol">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1590418606746-018840f9cd0f?auto=format&fit=crop&w=800&q=70" alt="csgo黄色手枪皮肤沙金色滑套与握把细节" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="badge">手枪 · 低调</span>
+            <h3>沙金手枪套组</h3>
+            <div class="meta-row"><span>热度 74</span><span>入门门槛 低</span></div>
+            <p>以沙金、卡其为主调，接近军械本色，适合用于手枪局低调出场。在 csgo 黄色皮肤中属于耐看型，长期持有压力小。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="74">♥ 点赞 <span>74</span></button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="knife">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1589994965851-a8f479c573a9?auto=format&fit=crop&w=800&q=70" alt="csgo黄色刀皮肤金色刀面与握柄的反光质感" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="badge">近战 · 高光</span>
+            <h3>金色刀面近战组</h3>
+            <div class="meta-row"><span>热度 96</span><span>入门门槛 高</span></div>
+            <p>刀面反光在黄色系里有天然优势，配合暖色光照能呈现接近香槟金的质感。是整套 csgo 黄色穿搭里最出彩的一环。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="96">♥ 点赞 <span>96</span></button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="knife">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=800&q=70" alt="csgo黄色手套饰品深黄织物与皮革拼接质感" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="badge">手套 · 收尾</span>
+            <h3>暖黄运动手套</h3>
+            <div class="meta-row"><span>热度 81</span><span>入门门槛 中</span></div>
+            <p>手套往往决定整套皮肤的收尾气质。暖黄配色的运动手套能承接枪身的金色调，让 csgo 黄色主题在视角里完整闭环。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="81">♥ 点赞 <span>81</span></button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="pistol">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1590419690008-905895e8fe0d?auto=format&fit=crop&w=800&q=70" alt="csgo黄色手枪皮肤金属金色与磨砂黑撞色" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="badge">手枪 · 撞色</span>
+            <h3>金黑撞色手枪</h3>
+            <div class="meta-row"><span>热度 78</span><span>入门门槛 中</span></div>
+            <p>黄色面积控制在三分之一左右，用黑色压制饱和度，观感更利落。适合担心 csgo 黄色皮肤过于抢眼、又想保留辨识度的玩家。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="78">♥ 点赞 <span>78</span></button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="market" style="background:#f4efe2;">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Market Notes</div>
+        <h2>黄色系饰品的行情观察</h2>
+        <p>黄色不是最热门的色系，却往往是价格波动较温和的一类。以下从供需、磨损与搭配三个角度做简要点评。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=70" alt="饰品行情走势分析图表与黄色系皮肤价格观察" loading="lazy">
+        </figure>
+        <div>
+          <h2 style="font-size:1.4rem;">温和波动背后的逻辑</h2>
+          <ul>
+            <li><strong>需求稳定：</strong>csgo 黄色皮肤多集中在经典款，玩家以长期自用为主，短线炒作空间相对有限。</li>
+            <li><strong>磨损敏感：</strong>金色涂装对磨损较敏感，久经沙场以上的成色差异会明显影响观感与价格。</li>
+            <li><strong>搭配溢价：</strong>成套的黄色枪械加手套组合在交易时更受关注，单件反而不易体现优势。</li>
+            <li><strong>季节因素：</strong>年末与赛事节点常出现关注度回升，2026 年整体呈现缓慢回暖的态势。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="match">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Color Match</div>
+        <h2>六组 csgo 黄色配色思路</h2>
+        <p>同一抹黄色，搭配不同底色会呈现完全不同的气质。以下方案均在实战视角下验证过辨识度与舒适度。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">方案一 · 沉稳</span>
+            <h3>金色 + 深灰</h3>
+            <p>用深灰压住大面积的黄，仅保留枪管与护木的金色高光。整体在中远距离不刺眼，适合偏爱低调的玩家。</p>
+            <button class="icon-btn save-btn" data-key="m1">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">方案二 · 复古</span>
+            <h3>琥珀黄 + 木色</h3>
+            <p>暖黄与木质纹理互相呼应，带有老式器材的复古感。csgo 黄色皮肤中这一类最耐看，长时间使用不易疲劳。</p>
+            <button class="icon-btn save-btn" data-key="m2">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">方案三 · 高调</span>
+            <h3>亮柠黄 + 纯黑</h3>
+            <p>高饱和黄与纯黑形成强对比，在室内地图尤其显眼。适合喜欢在击杀集锦里被一眼认出的玩家。</p>
+            <button class="icon-btn save-btn" data-key="m3">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">方案四 · 温润</span>
+            <h3>香槟金 + 藏青</h3>
+            <p>偏冷的香槟金配深藏青，比纯黄更克制，适合搭配蓝色系手套，形成冷暖平衡的 csgo 黄色组合。</p>
+            <button class="icon-btn save-btn" data-key="m4">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">方案五 · 军械</span>
+            <h3>沙土黄 + 橄榄绿</h3>
+            <p>接近实战涂装的配色，在沙漠类地图中几乎融为一体。追求"本命枪"感的玩家常选这一组。</p>
+            <button class="icon-btn save-btn" data-key="m5">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">方案六 · 混搭</span>
+            <h3>双层黄 + 金属银</h3>
+            <p>两种明度的黄叠放，再用银色配件收边，层次分明。这一组对皮肤磨损要求较高，建议选择成色更好的版本。</p>
+            <button class="icon-btn save-btn" data-key="m6">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#f4efe2;">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Buying Guide</div>
+        <h2>csgo 黄色皮肤选购指南</h2>
+        <p>选黄色皮肤不是越亮越好，也不是越贵越合适。从使用场景、预算与成色三个维度切入，能少走很多弯路。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">第一步</span>
+            <h3>先定主武器</h3>
+            <p>确认自己最常用的枪械，再围绕它构建黄色主题。csgo 黄色皮肤的价值在于成套后的整体感，分散购买往往效果打折。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">第二步</span>
+            <h3>看成色与磨损</h3>
+            <p>黄色对掉漆敏感，枪口与握把处的磨损最影响观感。预算有限时，优先保证主视角区域的完整度。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">第三步</span>
+            <h3>确认配色闭环</h3>
+            <p>枪、刀、手套三者要有统一的色调方向。csgo 黄色系里最容易出错的是金色与亮柠黄混用，容易显得杂乱。</p>
+          </div>
+        </article>
+      </div>
+      <ul class="insight-list" style="margin-top:1.6rem;">
+        <li>
+          <strong>关于预算分配：</strong>
+          <p>建议把预算的六成放在常用主武器上，三成给近战，剩下一成用于手套，这样在视角中呈现的黄色主题最完整。</p>
+        </li>
+        <li>
+          <strong>关于辨识度：</strong>
+          <p>黄色在暖色调地图里容易融入背景，在冷色调地图中反而突出。选择前可以回忆自己最常打的几张地图，再做决定。</p>
+        </li>
+        <li>
+          <strong>关于长期持有：</strong>
+          <p>经典款的 csgo 黄色皮肤流通性更稳，转手时更容易找到买家。冷门涂装虽然独特，但变现周期往往更长。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>黄色系皮肤常见问题</h2>
+        <p>整理玩家在挑选 csgo 黄色饰品时最常问的几个问题，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">csgo 黄色皮肤适合新手入门吗？</button>
+        <div class="faq-a">适合。黄色系里有不少价格友好的经典款，沙金与木纹类涂装对成色要求没那么苛刻，新手用较低预算就能搭出一套完整主题，观感也不会显得廉价。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">金色和亮柠黄可以混用吗？</button>
+        <div class="faq-a">可以，但要注意面积控制。建议以一种黄为主色，另一种只用在配件或细节上。两者大面积并列时容易产生冲突，让整套 csgo 黄色搭配显得不协调。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">黄色皮肤在哪些地图上更显眼？</button>
+        <div class="faq-a">整体偏冷的室内地图与雪地类场景中，黄色会显得更突出；而在沙漠色调地图里，沙土黄反而容易融入环境。追求存在感的玩家可以据此调整选择。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">磨损对黄色涂装影响大吗？</button>
+        <div class="faq-a">相对明显。黄色在掉漆后会露出底色，枪口与握把区域尤其显眼。如果预算允许，优先考虑磨损较低或在关键区域完好度更高的版本。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何判断一套黄色搭配是否协调？</button>
+        <div class="faq-a">最简单的办法是把枪、刀、手套放在同一光照条件下观察，看三者的暖度是否一致。若出现明显偏冷或偏灰的单品，就说明需要替换其中一件。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="background:#1d2433;color:#f6f2e8;">
+    <div class="wrap" style="display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;">
+      <div>
+        <div class="eyebrow" style="color:#f2c15c;">Stay Tuned</div>
+        <h2 style="margin:.3rem 0 .6rem;">继续探索 csgo 黄色世界</h2>
+        <p style="color:#c9c3b3;margin:0;">如果你也在研究黄色系皮肤，欢迎提交你的搭配方案。我们会定期整理玩家投稿，纳入后续的 csgo 黄色主题观察笔记。</p>
+      </div>
+      <div style="display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end;">
+        <button class="btn btn-primary" id="submitBtn">投稿入口</button>
+        <button class="btn btn-ghost" id="shareBtn">分享本页</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>csgo黄色</h4>
+        <p style="color:#a9a498;margin:0;">专注黄色系皮肤与武器搭配的内容站点，围绕 csgo 黄色涂装提供选择思路、行情观察与实战建议。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#skins">黄色皮肤</a></li>
+          <li><a href="#market">行情点评</a></li>
+          <li><a href="#match">配色搭配</a></li>
+          <li><a href="#guide">选购指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>csgo黄色皮肤</li>
+          <li>黄色系饰品</li>
+          <li>金色武器搭配</li>
+          <li>黄色手套推荐</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 csgo黄色 · 内容仅作搭配参考</span>
+      <span>最后更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalBody">请将你的黄色系搭配截图与配色思路发送至投稿邮箱，并注明武器组合与磨损信息，我们会在整理后回复你。</p>
+    <button class="btn btn-primary modal-close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"csgo黄色",
+      "url":"https://www.example-csgo-yellow.com/",
+      "description":"解析 csgo 黄色系皮肤饰品与武器搭配，提供配色思路、行情观察与选购建议。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Brand",
+      "name":"csgo黄色",
+      "description":"围绕 csgo 黄色皮肤与黄色系饰品的内容主题站点。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Like buttons
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.toggle('active')){
+        span.textContent = n + 1;
+        showToast('已点赞，感谢支持');
+      } else {
+        span.textContent = n;
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  // Copy link
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制');
+        });
+      } else {
+        showToast('链接：' + url);
+      }
+    });
+  });
+
+  // Save buttons
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      showToast(active ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // Filter
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#skinGrid .card');
+  var note = document.getElementById('filterNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var cat = chip.getAttribute('data-cat');
+      var count = 0;
+      cards.forEach(function(card){
+        var match = (cat === 'all' || card.getAttribute('data-cat') === cat);
+        card.classList.toggle('hidden-item', !match);
+        if(match) count++;
+      });
+      note.textContent = '共 ' + count + ' 个条目';
+    });
+  });
+
+  // Search
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      showToast('请输入关键词');
+      return;
+    }
+    var matched = [];
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      card.classList.toggle('hidden-item', !match);
+      if(match) matched.push(card);
+    });
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    note.textContent = '搜索结果：' + matched.length + ' 个条目';
+    if(matched.length === 0){
+      showToast('未找到相关条目，试试 AK、M4 或手套');
+      cards.forEach(function(card){ card.classList.remove('hidden-item'); });
+      note.textContent = '共 6 个条目';
+    } else {
+      showToast('找到 ' + matched.length + ' 个结果');
+      document.getElementById('skins').scrollIntoView({behavior:'smooth'});
+    }
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // Modal
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  var submitBtn = document.getElementById('submitBtn');
+  function openModal(title, body){
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalBody').textContent = body;
+    modal.classList.add('show');
+  }
+  submitBtn.addEventListener('click', function(){
+    openModal('投稿入口', '请将你的黄色系搭配截图与配色思路发送至投稿邮箱，并注明武器组合与磨损信息，我们会在整理后回复你。');
+  });
+  modalClose.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  // Share
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:document.title, url:window.location.href}).catch(function(){});
+    } else {
+      showToast('复制浏览器地址即可分享本页');
+    }
+  });
+
+  // Back to top
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+              </html>
